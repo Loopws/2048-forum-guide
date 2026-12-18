@@ -5,21 +5,6 @@ description: 2048核基地最新地址打不开排查清单：主域名直连说
 
 # 2048核基地（hjd2048）打不开排查与防走丢速查手册
 
-<div align="center">
-
-### 安心小铺 24小时自助发卡直达：三网直连地址 · 成品老号 · 威望米粒 · 金币代充
-
-[![三网直连最新地址](https://img.shields.io/badge/%E4%B8%89%E7%BD%91%E7%9B%B4%E8%BF%9E%E5%9C%B0%E5%9D%80-%E6%B0%B8%E4%B9%85%E5%9B%9E%E5%AE%B6%E5%8C%85%E6%9B%B4%E6%96%B0-ea580c?style=for-the-badge)](https://2048hao.com/products/6af750ea3e5c21619a311600?utm_source=github&utm_medium=doc)
-[![立即进入 2048hao.com](https://img.shields.io/badge/%E7%AB%8B%E5%8D%B3%E8%BF%9B%E5%85%A5_2048hao.com-24H%E8%87%AA%E5%8A%A9%E7%A7%92%E5%8F%91-16a34a?style=for-the-badge)](https://2048hao.com/?utm_source=github&utm_medium=doc)
-[![40威望体验号](https://img.shields.io/badge/40%E5%A8%81%E6%9C%9B%E4%BD%93%E9%AA%8C%E5%8F%B7-%E5%8F%AF%E6%8D%A2200%E7%B1%B3%E7%B2%92-2563eb?style=for-the-badge)](https://2048hao.com/products/67b49fed6b7ac36286a81bf9?utm_source=github&utm_medium=doc)
-[![1W~10W金币自动代充](https://img.shields.io/badge/1W~10W%E9%87%91%E5%B8%81-%E8%87%AA%E5%8A%A8%E4%BB%A3%E5%85%85-7c3aed?style=for-the-badge)](https://2048hao.com/products/68118d36a7111cd7b1877ebb?utm_source=github&utm_medium=doc)
-
-**自动发货 · 订单随时可查 · 公开镜像打不开时点击上方橙色按钮直达三网直连合集**
-
-</div>
-
----
-
 > 返回总目录：[2048核基地新手完全指南（威望、米粒、金币与等级解析）](../README.md)  
 > 带完整截图对照版请阅读主站文章：[2048核基地最新地址打不开怎么办？防走丢与永久回家方法](https://2048hao.com/articles/2048-latest-address-access-guide?utm_source=github&utm_medium=doc)
 
