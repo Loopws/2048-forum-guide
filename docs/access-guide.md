@@ -5,6 +5,23 @@ description: 2048核基地最新地址打不开排查清单：主域名直连说
 
 # 2048核基地（hjd2048）打不开排查与防走丢速查手册
 
+<p align="center">
+  <a href="https://2048hao.com/?utm_source=github&utm_medium=doc_banner">
+    <img src="../assets/banner-2048hao.webp" alt="2048核基地米粒金币成品号与金币充值 - 24小时自动发货 2048hao.com" width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <strong>24小时自动发货 · 售后质保包赔：</strong>
+  <a href="https://2048hao.com/?utm_source=github&utm_medium=doc">进入 2048hao.com 商城</a> ｜
+  <a href="https://2048hao.com/products/6af750ea3e5c21619a311600?utm_source=github&utm_medium=doc">三网直连回家地址</a> ｜
+  <a href="https://2048hao.com/products/67b49fed6b7ac36286a81bf9?utm_source=github&utm_medium=doc">40威望体验号</a> ｜
+  <a href="https://2048hao.com/products/67b4a47e6b7ac36286a81c45?utm_source=github&utm_medium=doc">100威望侠客号（500米粒）</a> ｜
+  <a href="https://2048hao.com/products/68118d36a7111cd7b1877ebb?utm_source=github&utm_medium=doc">金币自动代充</a>
+</p>
+
+---
+
 > 返回总目录：[2048核基地新手完全指南（威望、米粒、金币与等级解析）](../README.md)  
 > 带完整截图对照版请阅读主站文章：[2048核基地最新地址打不开怎么办？防走丢与永久回家方法](https://2048hao.com/articles/2048-latest-address-access-guide?utm_source=github&utm_medium=doc)
 
