@@ -1,0 +1,10 @@
+title: 2048核基地（hjd2048）新手指南与防走丢文档站
+description: 2048核基地（hjd2048）威望、米粒、金币规则解析，最新地址打不开排查与永久回家防失联速查文档。
+lang: zh-CN
+theme: jekyll-theme-primer
+plugins:
+  - jekyll-relative-links
+  - jekyll-seo-tag
+relative_links:
+  enabled: true
+  collections: true
